@@ -1,0 +1,139 @@
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\appsettings.Development.json
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\appsettings.json
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\project musa 2.staticwebassets.runtime.json
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\project musa 2.staticwebassets.endpoints.json
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\project musa 2.exe
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\project musa 2.deps.json
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\project musa 2.runtimeconfig.json
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\project musa 2.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\project musa 2.pdb
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.GeneratedMSBuildEditorConfig.editorconfig
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.AssemblyInfoInputs.cache
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.AssemblyInfo.cs
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.csproj.CoreCompileInputs.cache
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.MvcApplicationPartsAssemblyInfo.cache
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.RazorAssemblyInfo.cache
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.RazorAssemblyInfo.cs
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\scopedcss\bundle\project musa 2.styles.css
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\scopedcss\projectbundle\project musa 2.bundle.scp.css
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\staticwebassets.build.json
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\staticwebassets.development.json
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.dll
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\refint\project musa 2.dll
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.pdb
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.genruntimeconfig.cache
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\ref\project musa 2.dll
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project musa 2.csproj.AssemblyReference.cache
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Azure.Core.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Azure.Identity.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Humanizer.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.CodeDom.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Kisan Dost\project musa 2\project musa 2\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Kisan Dost\project musa 2\project musa 2\obj\Debug\net8.0\project .91B44F3C.Up2Date

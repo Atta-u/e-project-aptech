@@ -1,0 +1,99 @@
+﻿@{
+    ViewData["Title"] = "Free Recipes";
+}
+
+<div class="container mt-4">
+
+    <!-- ================= PAGE TITLE ================= -->
+    <div class="text-center mb-4">
+        <h2 class="text-danger fw-bold">Free Recipes</h2>
+        <p class="text-muted">
+            Enjoy delicious recipes shared by James Thew – free for everyone!
+        </p>
+    </div>
+
+    <!-- ================= SEARCH BAR ================= -->
+    <div class="row mb-4">
+        <div class="col-md-8 mx-auto">
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search free recipes..." />
+                <button class="btn btn-dark" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ================= RECIPES LIST ================= -->
+    <div class="row">
+
+        <!-- Recipe Card 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow h-100">
+                <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Recipe Image">
+
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Vegetable Pasta</h5>
+                    <p class="card-text">
+                        A healthy and delicious vegetable pasta recipe, perfect for lunch or dinner.
+                    </p>
+                </div>
+
+                <div class="card-footer text-center">
+                    <a asp-controller="Recipes" asp-action="Details" class="btn btn-outline-danger btn-sm">
+                        View Recipe
+                    </a>
+                    <a asp-controller="Feedback" asp-action="Create" class="btn btn-dark btn-sm ms-2">
+                        Give Feedback
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe Card 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow h-100">
+                <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Recipe Image">
+
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Fresh Fruit Juice</h5>
+                    <p class="card-text">
+                        Refreshing mixed fruit juice packed with vitamins and energy.
+                    </p>
+                </div>
+
+                <div class="card-footer text-center">
+                    <a asp-controller="Recipes" asp-action="Details" class="btn btn-outline-danger btn-sm">
+                        View Recipe
+                    </a>
+                    <a asp-controller="Feedback" asp-action="Create" class="btn btn-dark btn-sm ms-2">
+                        Give Feedback
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe Card 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow h-100">
+                <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Recipe Image">
+
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Chicken Biryani</h5>
+                    <p class="card-text">
+                        Traditional spicy chicken biryani with rich aroma and taste.
+                    </p>
+                </div>
+
+                <div class="card-footer text-center">
+                    <a asp-controller="Recipes" asp-action="Details" class="btn btn-outline-danger btn-sm">
+                        View Recipe
+                    </a>
+                    <a asp-controller="Feedback" asp-action="Create" class="btn btn-dark btn-sm ms-2">
+                        Give Feedback
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>

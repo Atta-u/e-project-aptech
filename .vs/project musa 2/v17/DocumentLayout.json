@@ -1,0 +1,584 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Kisan Dost\\project musa 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\accounts\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\accounts\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\contest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\contest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\contestsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\contestsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\tip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\tip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\createtip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\createtip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\createrecipe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\createrecipe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\announcements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\announcements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\contestposts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\contestposts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\contests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\contests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\tips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\tips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\recipes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\recipes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\faq\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\faq\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\feedback\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\feedback\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\announcement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\announcement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\contest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\contest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\tips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\tips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\recipes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\recipes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\recipes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\recipes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\recipes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\recipes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\recipes\\free.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\recipes\\free.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|e:\\kisan dost\\project musa 2\\project musa 2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5661963-E478-4ACB-B2D4-8500F900DC5F}|project musa 2\\project musa 2.csproj|solutionrelative:project musa 2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Data\\DbInitializer.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "project musa 2\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:10:33.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "project musa 2\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:07:28.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Feedback.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\Feedback.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Feedback.cs",
+              "RelativeToolTip": "project musa 2\\Models\\Feedback.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:59:29.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Announcement.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Announcement.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\Announcement.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Announcement.cs",
+              "RelativeToolTip": "project musa 2\\Models\\Announcement.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:59:11.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\User.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\User.cs",
+              "RelativeToolTip": "project musa 2\\Models\\User.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:57:17.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Program.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Program.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Program.cs",
+              "RelativeToolTip": "project musa 2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:52:11.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Accounts\\Login.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Accounts\\Login.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Accounts\\Login.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Accounts\\Login.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:30:23.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:23:30.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:25:57.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Controllers\\AdminController.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "project musa 2\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:21:37.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContestSubmission.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\ContestSubmission.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\ContestSubmission.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\ContestSubmission.cs",
+              "RelativeToolTip": "project musa 2\\Models\\ContestSubmission.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:58:42.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "project musa 2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:50:57.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Contest.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Contest.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\Contest.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Contest.cs",
+              "RelativeToolTip": "project musa 2\\Models\\Contest.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:58:25.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Tip.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Tip.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\Tip.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Tip.cs",
+              "RelativeToolTip": "project musa 2\\Models\\Tip.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:58:08.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Recipe.cs",
+              "RelativeDocumentMoniker": "project musa 2\\Models\\Recipe.cs",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Models\\Recipe.cs",
+              "RelativeToolTip": "project musa 2\\Models\\Recipe.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwBYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:57:42.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\appsettings.json",
+              "RelativeDocumentMoniker": "project musa 2\\appsettings.json",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\appsettings.json",
+              "RelativeToolTip": "project musa 2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T06:52:45.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateTip.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\CreateTip.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\CreateTip.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\CreateTip.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\CreateTip.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:50:26.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateRecipe.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\CreateRecipe.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\CreateRecipe.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\CreateRecipe.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\CreateRecipe.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:49:41.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Announcements.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Announcements.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\Announcements.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Announcements.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\Announcements.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:49:01.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ContestPosts.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\ContestPosts.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\ContestPosts.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\ContestPosts.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\ContestPosts.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:48:16.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Contests.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Contests.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\Contests.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Contests.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\Contests.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:47:42.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Tips.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Tips.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\Tips.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Tips.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\Tips.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:46:43.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Recipes.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Recipes.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\Recipes.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Recipes.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\Recipes.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:46:09.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:45:33.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Faq\\Index.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Faq\\Index.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Faq\\Index.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Faq\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:43:09.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Feedback\\Create.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Feedback\\Create.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Feedback\\Create.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Feedback\\Create.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:42:09.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Announcement\\Index.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Announcement\\Index.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Announcement\\Index.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Announcement\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:41:18.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Contest\\Index.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Contest\\Index.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Contest\\Index.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Contest\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:40:30.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Tips\\Create.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Tips\\Create.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Tips\\Create.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Tips\\Create.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:39:38.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Create.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Recipes\\Create.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Create.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Recipes\\Create.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:38:24.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Details.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Recipes\\Details.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Details.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Recipes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:37:45.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Index.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Recipes\\Index.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Index.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Recipes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:37:10.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Free.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Free.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Recipes\\Free.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Recipes\\Free.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Recipes\\Free.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:32:13.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:24:44.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "project musa 2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\Kisan Dost\\project musa 2\\project musa 2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "project musa 2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:24:38.353Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- ================= HERO SECTION ================= -->
+<div class="container mt-4">
+
+    <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+            <h1 class="display-5 fw-bold text-danger">
+                Welcome to James Thew Cooking World
+            </h1>
+            <p class="lead mt-3">
+                Learn cooking from a professional five-star hotel chef.
+                Discover recipes, cooking tips, and participate in exciting contests.
+            </p>
+
+            <a asp-controller="Recipes" asp-action="Free" class="btn btn-danger me-2">
+                View Free Recipes
+            </a>
+
+            <a asp-controller="Home" asp-action="Login" class="btn btn-outline-dark">
+                Login / Register
+            </a>
+        </div>
+
+        <div class="col-md-6 text-center">
+            <img src="https://via.placeholder.com/450x300"
+                 class="img-fluid rounded shadow"
+                 alt="Cooking Image">
+        </div>
+    </div>
+
+    <!-- ================= FEATURES SECTION ================= -->
+    <div class="row text-center">
+        <div class="col-md-3 mb-4">
+            <div class="card shadow h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Free Recipes</h5>
+                    <p class="card-text">
+                        Access delicious recipes without registration.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card shadow h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Premium Membership</h5>
+                    <p class="card-text">
+                        Unlock exclusive recipes and cooking tips.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card shadow h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Cooking Contests</h5>
+                    <p class="card-text">
+                        Participate in contests and win exciting prizes.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card shadow h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Feedback & FAQs</h5>
+                    <p class="card-text">
+                        Share feedback and get answers to your questions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,144 @@
+﻿@{
+    ViewData["Title"] = "Login / Register";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg">
+                <div class="card-header bg-dark text-white text-center">
+                    <h4>James Thew Cooking World</h4>
+                    <p class="mb-0">Login / Register</p>
+                </div>
+
+                <!-- Tab Buttons -->
+                <div class="tab-container text-center mt-3">
+                    <button class="tab-btn active" onclick="showTab('login')">Login</button>
+                    <button class="tab-btn" onclick="showTab('register')">Register</button>
+                </div>
+
+                <div class="card-body">
+
+                    <!-- Login Form -->
+                    <div id="login" class="tab-content">
+                        <form method="post" asp-action="Login" asp-controller="Home">
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" name="email" placeholder="Enter email" required />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control" name="password" placeholder="Enter password" required />
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-dark">Login</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Register Form -->
+                    <div id="register" class="tab-content" style="display:none;">
+                        <form method="post" asp-action="Register" asp-controller="Home">
+                            <div class="mb-3">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" name="name" placeholder="Enter your name" required />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" name="email" placeholder="Enter email" required />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control" name="password" placeholder="Create password" required />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Select Membership</label>
+                                <select class="form-select" name="membership" required>
+                                    <option value="">-- Select Plan --</option>
+                                    <option value="Monthly">Monthly Subscription – $10</option>
+                                    <option value="Yearly">Yearly Subscription – $100</option>
+                                </select>
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-danger">Register & Pay</button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+
+                <div class="card-footer text-center text-muted">
+                    <small>Free users can view free recipes without registration.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Internal CSS -->
+<style>
+    .tab-container {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .tab-btn {
+        padding: 10px 20px;
+        cursor: pointer;
+        background-color: #f1f1f1;
+        border: none;
+        margin: 0 5px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .tab-btn.active {
+            background-color: #343a40;
+            color: white;
+            border-radius: 5px;
+        }
+
+    .tab-content {
+        animation: fadeIn 0.3s;
+    }
+
+  
+
+    {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+    }
+</style>
+
+<!-- Internal JavaScript -->
+<script>
+    function showTab(tabName) {
+        var loginForm = document.getElementById('login');
+        var registerForm = document.getElementById('register');
+        var buttons = document.getElementsByClassName('tab-btn');
+
+        if (tabName === 'login') {
+            loginForm.style.display = 'block';
+            registerForm.style.display = 'none';
+            buttons[0].classList.add('active');
+            buttons[1].classList.remove('active');
+        } else {
+            loginForm.style.display = 'none';
+            registerForm.style.display = 'block';
+            buttons[0].classList.remove('active');
+            buttons[1].classList.add('active');
+        }
+    }
+</script>
